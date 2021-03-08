@@ -1,1 +1,1 @@
-Welcome to the 3DCatoms wiki!
+![3D Catoms logo](https://uploads-ssl.webflow.com/5f9d34a502ba781ae1090c11/5fcb7a691d0e59a559bc0ba1_pm_logo-screen.png)
