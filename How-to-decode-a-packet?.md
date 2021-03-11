@@ -1,3 +1,9 @@
+:question: Radio packets received from the micro mote chip are 192 bits long, with 96 bits where 16 bits are CRC and 80 is actual payload. The goal here is to decode an hexadecimal packet to read up to 4 temperature data per packet. In this article, measured temperature T0 is expected to be equal to _35,8121C_.
+
+---
+
+### 1️⃣ Temperature calibration decoding
+
 1. CRC
 2. Packet #
 3. Ref code
@@ -16,6 +22,8 @@ Here we can find Coef A & B values:
 - `03a980` (hex) = 240 000 (dec)
 - `393870` (hex) = 3 750 000 (dec)
 
+### 2️⃣ Temperature measurements
+
 ```
 "Data TX"
 1   |2|3|4             |
@@ -29,13 +37,12 @@ But we cannot find coherent values regarding outputs above:
 
 - `080f` (hex) = 2063 (dec) ≠ 35,8121C
 
-We clearly see the mismatch for **Data Tx** values from hexa to decimal conversion, meaning there are more steps before getting the temperature:
-
+We clearly see the mismatch for **Data Tx** payload values from hexa to decimal conversion, meaning it requires a bit more computation steps before getting the right temperature:
 `B / 1000 /( A / 1000 - ln ( data * 17500 / 2^8 ) ) - 273`
 
 Where A = `coefA`, B = `coefB` and data = `Tn`
 
-- Code snippet
+- Code snippet (python)
 ```python
 batch_cal = [0.0, 0.0, 0.0, 0.0, 1.0, 0.0]
 temp = global_cal_b / 1000.0 / (global_cal_a / 1000.0 - math.log(float(in_data) * 17500.0 / 256.0)) - 273.0;
@@ -47,3 +54,5 @@ for ii in range(CAL_POLY_ORDER+1):
         poly_accum += cur_poly_coeff
 return round(poly_accum, 4)
 ```
+
+Batch calibration (known skewed chip batch) here is 0. This function output is = 35,8121C as expected.
