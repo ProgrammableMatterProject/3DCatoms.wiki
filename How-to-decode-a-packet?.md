@@ -1,4 +1,4 @@
-:question: Radio packets received from the micro mote chip are 192 bits long, with 96 bits where 16 bits are CRC and 80 is actual payload. The goal here is to decode an hexadecimal packet to read up to 4 temperature data per packet. In this article, measured temperature T0 is expected to be equal to _35,8121C_.
+:question: Radio packets received from the micro mote are 192 bits long, with 96 bits where 16 bits are CRC and 80 is actual payload. The goal here is to decode an hexadecimal packet to read up to 4 temperature data per packet. Measured temperature T0 is expected to be equal to _35,8121 C_ as shown in [How-does-a-received-packets-looks-like](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/How-does-a-received-packets-looks-like).
 
 ---
 
@@ -35,7 +35,7 @@ CRC |dat|T3 |T2 |T1 |T0|
 
 But we cannot find coherent values regarding outputs above:
 
-- `080f` (hex) = 2063 (dec) ≠ 35,8121C :sun_with_face:
+- `080f` (hex) = 2063 (dec) ≠ 35,8121 C :sun_with_face:
 
 We clearly see the mismatch for **Data Tx** payload values from hexa to decimal conversion, meaning it requires a bit more computation steps before getting the right temperature:
 `B / 1000 /( A / 1000 - ln ( data * 17500 / 2^8 ) ) - 273`
@@ -55,4 +55,4 @@ for ii in range(CAL_POLY_ORDER+1):
 return round(poly_accum, 4)
 ```
 
-Batch calibration (known skewed chip batch) here is 0. This function output is = 35,8121C as expected 🏆 
+Batch calibration (known skewed chip batch) here is 0. This function output is = 35,8121 C as expected 🏆 
