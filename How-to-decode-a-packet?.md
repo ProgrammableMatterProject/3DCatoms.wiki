@@ -35,7 +35,7 @@ CRC |dat|T3 |T2 |T1 |T0|
 
 But we cannot find coherent values regarding outputs above:
 
-- `080f` (hex) = 2063 (dec) ≠ 35,8121C
+- `080f` (hex) = 2063 (dec) ≠ 35,8121C :sun_with_face:
 
 We clearly see the mismatch for **Data Tx** payload values from hexa to decimal conversion, meaning it requires a bit more computation steps before getting the right temperature:
 `B / 1000 /( A / 1000 - ln ( data * 17500 / 2^8 ) ) - 273`
@@ -55,4 +55,4 @@ for ii in range(CAL_POLY_ORDER+1):
 return round(poly_accum, 4)
 ```
 
-Batch calibration (known skewed chip batch) here is 0. This function output is = 35,8121C as expected.
+Batch calibration (known skewed chip batch) here is 0. This function output is = 35,8121C as expected 🏆 
