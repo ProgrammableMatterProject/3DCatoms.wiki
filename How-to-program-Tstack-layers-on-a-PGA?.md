@@ -1,4 +1,4 @@
-:question: The goal here is to program a tstack (flash a new firmware) without taking any risk of leaving the program in a blocking state, thanks to the ability of rebooting the whole system to reset it. Which means to be able to do so there is no embedded battery to the system. That is why we are using a PGA socket which is different from the the epoxy enclosed TC110 unit.
+:question: The goal here is to program a tstack (flash a new firmware) without taking any risk of leaving the program in a blocking state, thanks to the ability of rebooting the whole system to reset it. Which means to be able to do so there is no embedded battery to the system. That is why we are using a PGA socket which is different from the the epoxy enclosed TC110 unit. While the former is for pure development purpose, the latter will receive the released version of the firmware.
 
 ---
 
