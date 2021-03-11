@@ -8,7 +8,8 @@ Components list:
 1. PGA Socket
 2. PGA
 3. ICE board
-4. 
+4. Base station
+5. Power Supply
 
 ![PGA lab setup](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/12a4d743-6a80-425d-a648-619bbda70508/M3_PGA_Setup_2021.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210311%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210311T105241Z&X-Amz-Expires=86400&X-Amz-Signature=8e2ac4724dc4c9d35d18050cf0aabb2f6a3b9fd250537b449cbf5994e64050ff&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22M3_PGA_Setup_2021.jpg%22)
 *Platform setup involving a base station (connected to a gateway), and ICE board and a PGA socket with Tstack layers DC powered with 4.2V*
@@ -39,13 +40,15 @@ As a PGA does not embed a battery layer, memory is lost when powered down. So fi
 
 ### 3️⃣ Update radio
 
-It is common that radio transmitter center frequency on the chip shift, so it is required to change that CFO to **204.7 MHz** approximately, before sending any trigger. Otherwise you would not be able to read the answer back. If the provided 204.7 MHz frequency does not work for you, try several ones starting from 0XFFFF, taking into account thw actual field is only 14 bits, so the upper two 1's in FFFF would be irrelevant.
+It is common that radio transmitter center frequency on the chip shift, so it is required to change that CFO to **204.7 MHz** approximately, before sending any trigger. Otherwise you would not be able to read the answer back. If this frequency does not work for you, try several ones starting from 0XFFFF, taking into account thw actual field is only 14 bits, so the upper two 1's in FFFF would be irrelevant.
 
 → `m3_ice -y -s COM24 goc -d 0.5 -V3 -g 25 message 0000008C 220007FF`
 
 _`0x8C` is the GOC wakeup trigger, `0x22` is the code tag corresponding to CFO update, and `0x07FF` the frequency_
 
-### Sending and receiving 
+### 4️⃣ Sending and receiving 
+
+Commands below trigger actions when received by the chip on VGOC. The answer, if any, is sent back on a different medium i.e. RF (hence the update we made above). The embedded SRR (Short Radio Range) layer is readable at 5 cm max. That is why the PGA should be on top of the base station, facing down towards the reception antenna on the base station _(see picture above)_.
 
 Retrieve chip ID → `m3_ice -y -s COM24 goc -d 0.5 -V3 -g 25 message 0000008C 20000000`
 
