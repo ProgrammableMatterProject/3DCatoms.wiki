@@ -1,3 +1,7 @@
+:question: While some rules and safe steps need to be respected to avoid damaging units, we recommend using following IDE environment, system configuration, and scripts to work efficiently and safely.
+
+---
+
 # Windows
 
 ## CLion
