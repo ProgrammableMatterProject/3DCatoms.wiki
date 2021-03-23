@@ -2,6 +2,16 @@
 
 ---
 
+### ⚠️ Safe-Programming Checklist
+*Please, follow these checkpoints before any attempt to program or handle a PGA.*
+- [ ]  PGA socket VSS pin is wired to a wall GND or a power supply's GND output.
+- [ ]  Power supply is on with only GND connected, and VCC disconnected.
+- [ ]  Programmer is wearing a static-safe wristband connected to the same GND.
+- [ ]  PGA socket sits on a static-safe mattress connected to same GND.
+- [ ]  Voltage output is still between **4 - 4.2 VDC**.
+- [ ]  Connect VCC to VBAT and wait **~40 seconds** before programming.
+- [ ]  Preferably use delay-safe script [m3-relay.py](https://github.com/ProgrammableMatterProject/pm-cli/blob/master/m3_relay.py) to program a PGA.
+
 ### 0️⃣ Setup configuration
 
 Components list:
@@ -15,14 +25,15 @@ Components list:
 *Platform setup involving a base station (connected to a gateway), and ICE board and a PGA socket with Tstack layers DC powered with 4.2V*
 
 ### 1️⃣ Power supply
+1. Make sure the PGA is correctly connected on a socket, PGA's coordinates much match the socket's written on its black enclosure. Then switch the socket's handle in lock position. 
+2. Take a bench top power supply and disconnect cables from outputs to avoid current spike when turned on, otherwise it could damage the PGA.
+3. Connect the ground to an static-safe mat and wristband. As PGA are not enclosed in epoxy they are exposed to electrostatic damages.
+4. Turn it on and set it to output **4.2 VDC**. 
+5. Connect the power supply ground across **VSS** _(PGA)_ and **GND** _(ICE)_, **THEN** the positive output to **VBAT**_(PGA)_
+6. Connect a wire between **VGOC** pins on the _ICE board_ and the _PGA socket_
+7. It is recommended making a direct ground connection from the ICE board to the PGA. While they all are the same ground, it's best to have a dedicated signal and return connection for VGOC.
 
-1. Take a bench top power supply and disconnect cables from outputs to avoid current spike when turned, it could damage the PGA.
-2. Connect the ground to an anti-static mat and wristband. As PGA are not enclosed in epoxy they are exposed to electrostatic damages.
-3. Turn it on and set it to output **4.2 VDC**. 
-4. Connect the power supply ground across **VSS** _(PGA)_ and **GND** _(ICE)_, **THEN** the positive output to **VBAT**_(PGA)_
-5. Connect a wire between **VGOC** pins on the _ICE board_ and the _PGA socket_
-6. It is recommended making a direct ground connection from the ICE board to the PGA. While they all are the same ground, it's best to have a dedicated signal and return connection for VGOC.
-
+⚠️ *Use insulated connector to avoid shorts*
 
 ```
 Pad	Pin #	Pin Coord
@@ -30,6 +41,10 @@ VBAT	4	C1
 VGOC	6	D1
 VSS	10	F2
 ```
+
+![PGA socket coordinates](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/2KdSzzFoar3oKsB?x=1274&y=978&a=true&file=pga%2520socket.jpg&scalingup=0)
+
+*PGA socket coordinates*
 
 ### 2️⃣ Flashing the PRE's firmware
 
