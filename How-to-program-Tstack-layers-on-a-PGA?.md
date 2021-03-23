@@ -2,7 +2,7 @@
 
 ---
 
-### ⚠️ Safe-Programming Checklist
+### ⚠️ Programming-safe Checklist
 *Please, follow these checkpoints before any attempt to program or handle a PGA.*
 - [ ]  PGA socket VSS pin is wired to a wall GND or a power supply's GND output.
 - [ ]  Power supply is on with only GND connected, and VCC disconnected.
@@ -33,7 +33,7 @@ Components list:
 6. Connect a wire between **VGOC** pins on the _ICE board_ and the _PGA socket_
 7. It is recommended making a direct ground connection from the ICE board to the PGA. While they all are the same ground, it's best to have a dedicated signal and return connection for VGOC.
 
-⚠️ *Use insulated connector to avoid shorts*
+⚠️ *Use insulated connector heads to avoid shorts*
 
 ```
 Pad	Pin #	Pin Coord
@@ -49,6 +49,8 @@ VSS	10	F2
 ### 2️⃣ Flashing the PRE's firmware
 
 As a PGA does not embed a battery layer, memory is lost when powered down. So first thing to do after powering up is to flash the RAM with a program. Binary file size should not be more than 8192 bytes (RAM size).
+
+⚠️ All following command must have **goc option** `--led=ir` if programming an enclosed TC110 unit. See [How to interact with the TC110 with CLI](https://github.com/ProgrammableMatterProject/pm-cli/blob/master/README.md) for complete commands.
 
 → `m3_ice -y -s COM24 goc -d 0.5 -V3 -g 60 flash Tstack_ondemand_v6.5.hex`
 ⬇️ [_download package_](https://github.com/mbus/m3-python) ⬇️ [_download file_](https://cloud.femto-st.fr/nextcloud/index.php/s/QQn4nMJ4p58SESW)
