@@ -24,7 +24,7 @@ Output from the [Python GUI](https://github.com/ProgrammableMatterProject/pm-cli
     Plot saved C:\Users\rtribhou\Documents\CubeWorks\datalog_0504_2021-01-14T10_00_27.pdf
 ```
 
-![Paquet reçu et interprété par la GUI](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/bcb75d19-4d20-424a-a91c-b682f683c551/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210308%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210308T185328Z&X-Amz-Expires=86400&X-Amz-Signature=756161c191aec291432dcc406116610c27f510ac66148d74ccf381ba03993bf0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![Paquet reçu et interprété par la GUI](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/qRZZftHqH7Qif4k?x=2554&y=922&a=true&file=temperature%2520packet%2520gui.png&scalingup=0)
 
 *Packet received and decoded by the GUI*
 
@@ -89,6 +89,6 @@ Output from [m3_relay.py](https://github.com/ProgrammableMatterProject/pm-cli/bl
     Received:
 ```
 
-![Paquet brut en hexadecimal non décodé](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/979a7634-1ec2-438e-98b4-c1f4d43cce6a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210308%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210308T185608Z&X-Amz-Expires=86400&X-Amz-Signature=3874b7da297bdf10dbe5d70108e02e3ed84bb3b2626119ffe824af1faa352fb8&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![Paquet brut en hexadecimal non décodé](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/mWHRTL4n6XCPjnd?x=2554&y=922&a=true&file=temperature%2520raw%2520packet.png&scalingup=0)
 
 *Raw hexadecimal packet*
