@@ -21,7 +21,7 @@ Components list:
 4. Base station
 5. Power Supply
 
-![PGA lab setup](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/jZ3ww6oMykEfbFr?x=2554&y=922&a=true&file=M3%2520PGA%2520Setup%25202021.jpg&scalingup=0)
+    ![PGA lab setup](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/jZ3ww6oMykEfbFr?x=2554&y=922&a=true&file=M3%2520PGA%2520Setup%25202021.jpg&scalingup=0)
 *Platform setup involving a base station (connected to a gateway), and ICE board and a PGA socket with Tstack layers DC powered with 4.2V*
 
 ### 1️⃣ Power supply
