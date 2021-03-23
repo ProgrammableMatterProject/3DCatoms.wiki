@@ -48,7 +48,7 @@ VSS	10	F2
 
 ### 2️⃣ Flashing the PRE's firmware
 
-As a PGA does not embed a battery layer, memory is lost when powered down. So first thing to do after powering up is to flash the RAM with a program. Binary file size should not be more than 8 K (RAM size).
+As a PGA does not embed a battery layer, memory is lost when powered down. So first thing to do after powering up is to flash the RAM with a program. Binary file size should not be more than 8 Kb (RAM size).
 
 → `m3_ice -y -s COM24 goc -d 0.5 -V3 -g 60 flash Tstack_ondemand_v6.5.hex`
 ⬇️ [_download package_](https://github.com/mbus/m3-python) ⬇️ [_download file_](https://cloud.femto-st.fr/nextcloud/index.php/s/QQn4nMJ4p58SESW)
