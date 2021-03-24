@@ -24,7 +24,7 @@ Output from the [Python GUI](https://github.com/ProgrammableMatterProject/pm-cli
     Plot saved C:\Users\rtribhou\Documents\CubeWorks\datalog_0504_2021-01-14T10_00_27.pdf
 ```
 
-![Paquet reçu et interprété par la GUI](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/qRZZftHqH7Qif4k?x=2554&y=922&a=true&file=temperature%2520packet%2520gui.png&scalingup=0)
+![Paquet reçu et interprété par la GUI](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/temperature%20packet%20gui.png)
 
 *Packet received and decoded by the GUI*
 
@@ -89,6 +89,6 @@ Output from [m3_relay.py](https://github.com/ProgrammableMatterProject/pm-cli/bl
     Received:
 ```
 
-![Paquet brut en hexadecimal non décodé](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/mWHRTL4n6XCPjnd?x=2554&y=922&a=true&file=temperature%2520raw%2520packet.png&scalingup=0)
+![Paquet brut en hexadecimal non décodé](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/temperature%20raw%20packet.png)
 
 *Raw hexadecimal packet*
