@@ -21,7 +21,7 @@ Components list:
 4. Base station
 5. Power Supply
 
-    ![PGA lab setup](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/jZ3ww6oMykEfbFr?x=2554&y=922&a=true&file=M3%2520PGA%2520Setup%25202021.jpg&scalingup=0)
+    ![PGA lab setup](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/M3%20PGA%20Setup%202021.jpg)
 *Platform setup involving a base station (connected to a gateway), and ICE board and a PGA socket with Tstack layers DC powered with 4.2V*
 
 ### 1️⃣ Power supply
@@ -42,7 +42,7 @@ VGOC	6	D1
 VSS	10	F2
 ```
 
-![PGA socket coordinates](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/2KdSzzFoar3oKsB?x=1274&y=978&a=true&file=pga%2520socket.jpg&scalingup=0)
+![PGA socket coordinates](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/pga%20socket.jpg)
 
 *PGA socket coordinates*
 
@@ -53,7 +53,7 @@ As a PGA does not embed a battery layer, memory is lost when powered down. So fi
 ⚠️ All following command must have **goc option** `--led=ir` if programming an enclosed TC110 unit. See [How to interact with the TC110 with CLI](https://github.com/ProgrammableMatterProject/pm-cli/blob/master/README.md) for complete commands.
 
 → `m3_ice -y -s COM24 goc -d 0.5 -V3 -g 60 flash Tstack_ondemand_v6.5.hex`
-⬇️ [_download package_](https://github.com/mbus/m3-python) ⬇️ [_download file_](https://cloud.femto-st.fr/nextcloud/index.php/s/QQn4nMJ4p58SESW)
+⬇️ [_download package_](https://github.com/mbus/m3-python) ⬇️ [_download file_](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/files/3dcatoms/Tstack_ondemand_v6.5.hex)
 
 ### 3️⃣ Update radio
 
