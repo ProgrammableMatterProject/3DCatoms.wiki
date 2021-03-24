@@ -11,7 +11,7 @@
 3. ⬇️ Install [ARM EABI](https://developer.arm.com/-/media/Files/downloads/gnu-rm/10-2020q4/gcc-arm-none-eabi-10-2020-q4-major-win32.exe?revision=9a4bce5a-7577-4b4f-910d-4585f55d35e8&la=en&hash=068C813EEFFB68060B5FB40E6541BDE7159AFAA0) compiler
 4. Configure CLion with `Settings > Build, Execution, Deployment > Toolchain > Cygwin > Make` : write manually the full path to make (do not trust auto-detect). Then select `cygwin` under `Makefile` and `Build Tools > Make`
 
-    ![CLion Settings](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/YqqCXw2gfdTwiKz?x=2554&y=922&a=true&file=clion%2520config.png&scalingup=0)
+    ![CLion Settings](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/clion%20config.png)
 
 5. Open a project and select the Makefile in your working directory
 6. Build the project
@@ -39,7 +39,7 @@ compilation terminated.
 
 If you manage to successfully configure your environments, you should get something like as follow.
 
-![CLion IDE](https://cloud.femto-st.fr/nextcloud/index.php/apps/files_sharing/publicpreview/6JXwXkWfLe68DJF?x=2554&y=922&a=true&file=CLion%2520IDE.png&scalingup=0)
+![CLion IDE](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/CLion%20IDE.png)
 
 *CLion IDE with (1) tstack firmware code (2 & 3) python GUI (4) GUI console output (5) gateway relay script (6) m3_ice commands*
 
