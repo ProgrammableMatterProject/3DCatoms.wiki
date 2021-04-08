@@ -4,5 +4,5 @@
 2. [Interact with the TC110 (GUI)](../../pm-gui/blob/master/README.md)
 3. [Decode a packet](../wiki/Decode-a-packet)
 4. [Compile the firmware](../../pm-firmware/wiki/Compile-the-firmware) 🔐 
-5. [(Re)program systems for PGA](../../pm-firmware/wiki/wiki/(Re)program-systems-for-PGA) 🔐 
+5. [(Re)program systems for PGA](../../pm-firmware/wiki/(Re)program-systems-for-PGA) 🔐 
 5. [(Re)program systems for encapsulated units](#) 🔐 
