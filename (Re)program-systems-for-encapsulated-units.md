@@ -10,7 +10,7 @@ Components list:
 2. Gateway
 3. Power Supply
 
-![Base station](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/base%20station.jpg)
+<img src="https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/base%20station%20gateway.jpg" width="400">
 
 *Base station | Gateway*
 
