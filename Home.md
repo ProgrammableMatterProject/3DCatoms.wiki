@@ -5,4 +5,4 @@
 3. [Decode a packet](../wiki/Decode-a-packet)
 4. [Firmware development](../../pm-firmware/wiki/Firmware-development) 🔐 
 5. [(Re)program systems for PGA](../../pm-firmware/wiki/(Re)program-systems-for-PGA) 🔐 
-5. [(Re)program systems for encapsulated units](../../pm-firmware/wiki/(Re)program-systems-for-encapsulated-units) 🔐 
+5. [(Re)program systems for encapsulated units](../wiki/(Re)program-systems-for-encapsulated-units)
