@@ -1,4 +1,4 @@
-❓ Once the firmware is running as expected on a PGA, it is considered as less risked to flash it on an encapsulated system. Keep in mind that in the rare cases the code is corrupting the systems you will not be able to power-cycle an encapsulated unit. It is recommended to read and understand [(Re)program systems for PGA](https://www.notion.so/Re-program-systems-for-PGA-4befdeed6bc94ae8ac16537b27c87f9f) before reading this wiki.
+❓ Once the firmware is running as expected on a PGA, it is considered as less risked to flash it on an encapsulated system. Keep in mind that in the rare cases the code is corrupting the systems you will not be able to power-cycle an encapsulated unit. It is recommended to read and understand [(Re)program systems for PGA](https://www.notion.so/Re-program-systems-for-PGA-4befdeed6bc94ae8ac16537b27c87f9f)🔐 before reading this wiki.
 
 ---
 
@@ -14,7 +14,7 @@ Components list:
 
 *Base station | Gateway*
 
-⚠️ *Please, if programming on a static-sensitive system as a PGA follow [these checkpoints](../../(Re)program-systems-for-PGA#%EF%B8%8F-programming-safe-checklist).*
+⚠️ *Please, if programming on a static-sensitive system as a PGA follow [these checkpoints](../../(Re)program-systems-for-PGA#%EF%B8%8F-programming-safe-checklist)🔐.*
 
 # 1️⃣ Reprogram a system
 
