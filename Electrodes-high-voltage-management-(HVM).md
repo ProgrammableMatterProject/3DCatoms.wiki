@@ -123,16 +123,16 @@ Note: CFO and SFO value depend of your system as for instance :
 
 ---
 
-[![Live demo](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/3NWMPvrIyeM)
+[Live demo on Youtube](https://youtu.be/3NWMPvrIyeM)
 
 ## Power
 
-1. [Power the system](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/_new#1%EF%B8%8F%E2%83%A3-power-supply)
+1. [Power the system](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/Electrodes-high-voltage-management-(HVM)#1%EF%B8%8F%E2%83%A3-power-supply)
 2. Wait for ~40 secondes
-3. [Flash the firmware](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/_new#2%EF%B8%8F%E2%83%A3-flashing-the-prcs-firmware)
+3. [Flash the firmware](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/Electrodes-high-voltage-management-(HVM)#2%EF%B8%8F%E2%83%A3-flashing-the-prcs-firmware)
 4. Trim system’s CFO → `m3_ice -y -s COM5 goc -d 0.5 -V5 -g 60 message 0000008C F0003FFF`
 *There is a way to trim SFO if you'd like to receive from both on the same gateway. It requires some simple code changes that I can send if you are interested. This is writing 3FFF to the tuning cap bank for CFO in the radio layer. You don't need to write anything for SFO.*
-5. [Update the gateway](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/_new#3%EF%B8%8F%E2%83%A3-update-gateway)
+5. [Update the gateway](https://github.com/ProgrammableMatterProject/3DCatoms/wiki/Electrodes-high-voltage-management-(HVM)#3%EF%B8%8F%E2%83%A3-update-gateway)
 6. Trigger and read packet → `m3_ice -y -s COM5 goc -d 0.5 -V5 -g 60 message 0000008C D0000003`
 
 ## Charge
