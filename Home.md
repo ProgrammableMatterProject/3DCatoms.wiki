@@ -5,4 +5,5 @@
 3. [Decode a packet](../wiki/Decode-a-packet)
 4. [Firmware development](../../pm-firmware/wiki/Firmware-development) 🔐 
 5. [(Re)program systems for PGA](../../pm-firmware/wiki/(Re)program-systems-for-PGA) 🔐 
-5. [(Re)program systems for encapsulated units](../wiki/(Re)program-systems-for-encapsulated-units)
+6. [(Re)program systems for encapsulated units](../wiki/(Re)program-systems-for-encapsulated-units)
+7. [Electrodes high voltage management (HVM)](../../pm-firmware/wiki/Electrodes-high-voltage-management-(HVM)) 🔐 
